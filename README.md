@@ -73,7 +73,7 @@ Parameters can be changed in the ``parameters.txt`` file. There are currently 7 
 Tested with Python 3.14.
 
 ```bash
-git clone git@github.com:vulpesomnia/moose-simulation.git
+git clone https://github.com/vulpesomnia/moose-simulation.git
 cd ./moose-simulation/src/
 source .venv/bin/activate
 pip install -r requirements.txt
